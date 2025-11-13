@@ -1,0 +1,5 @@
+{
+  "name": "School Backoffice System",
+  "description": "A comprehensive backoffice management system for schools, supporting administrators, professors, and students. Features include user registration with admin approval, course management, grading, announcements, and a multi-language interface (French/Arabic).",
+  "requestFramePermissions": []
+}
